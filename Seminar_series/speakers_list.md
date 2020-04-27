@@ -16,7 +16,7 @@ To invite:
 
 -   Xie Chen
 
--   Klaus Mølmer \[pending\]
+-   Klaus Mølmer \[confirmed for June 10\]
 
 -   Atac Imamoglu
 
@@ -100,7 +100,7 @@ others are available if they are unavailable on that date.
 | May 27   | Nicola   | Akash    | April 13 | May 27   | C        |
 |          | Spaldin  |          |          |          | onfirmed |
 +----------+----------+----------+----------+----------+----------+
-|          | Klaus    | Eliska   | April 7  | Jun 10   | Pending  |
+| June 10  | Klaus    | Eliska   | April 7  | Jun 10   | Confirmed|
 |          | Moelmer  |          |          |          |          |
 +----------+----------+----------+----------+----------+----------+
 | June 24  | Ali      | Giulia   | Apr 14   | Jun 24   | C        |
