@@ -1,6 +1,6 @@
 # VSF meeting 2020-04-28
 
-Present:
+Present: Guilia, Anton, Valla, Babak, Daniel
 
 ## Agenda:
 
