@@ -72,6 +72,8 @@ To invite:
 
 -   Charlie Marcus \[confirmed for April 29\]
 
+-   Jon Simon (U Chicago)
+
 Notes:
 
 Every other Wednesday, 7:30 PM CET (1:30 PM EST).
