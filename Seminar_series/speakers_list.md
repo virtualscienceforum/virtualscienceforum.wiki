@@ -95,4 +95,4 @@ others are available if they are unavailable on that date.
 | June 24  | Ali Yazdani | Giulia   | Apr 14   | Jun 24   | Confirmed        |
 |          | Lucile Savary  | Akash    | April 3  |          | Declined |
 |          | Marcel Franz  | Babak    | Mar 28   | \--      | declined |
-|          | Nathalie de Leon  | Valla    | July 7   | July 22      | - |
+|  July 22 | Nathalie de Leon  | Valla    | July 7   | July 22      | Confirmed |
