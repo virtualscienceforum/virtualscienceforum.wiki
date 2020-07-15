@@ -46,9 +46,7 @@ To invite:
 
 - Andrea Young
 
--   [Vidya
-    > Madhavan](https://physics.illinois.edu/people/directory/profile/vm1)
-    > \[confirmed for May 13\]
+-   [Vidya Madhavan](https://physics.illinois.edu/people/directory/profile/vm1) \[confirmed for May 13\]
 
 -   Immanuel Bloch
 
@@ -80,7 +78,7 @@ Notes:
 
 Every other Wednesday, 7:30 PM CET (1:30 PM EST).
 
-May 27, June 10, June 24 are the next open slots
+~~May 27, June 10, June 24~~ August 19+ are the next open slots
 
 **Please invite to one date and mark it in the table**, but note that
 others are available if they are unavailable on that date.
@@ -96,3 +94,5 @@ others are available if they are unavailable on that date.
 |          | Lucile Savary  | Akash    | April 3  |          | Declined |
 |          | Marcel Franz  | Babak    | Mar 28   | \--      | declined |
 |  July 22 | Nathalie de Leon  | Valla    | July 7   | July 22      | Confirmed |
+|  August 5 | Titus Neupert  | Eliska    | ?   | ?      | Confirmed |
+|   | Mohammad Hafezi  | Babak   | July 15   |   August 19    |  |
