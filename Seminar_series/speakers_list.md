@@ -95,4 +95,4 @@ others are available if they are unavailable on that date.
 |          | Marcel Franz  | Babak    | Mar 28   | \--      | declined |
 |  July 22 | Nathalie de Leon  | Valla    | July 7   | July 22      | Confirmed |
 |  August 5 | Titus Neupert  | Eliska    | ?   | ?      | Confirmed |
-|   | Mohammad Hafezi  | Babak   | July 15   |   August 19    |  |
+| August 19  | Mohammad Hafezi  | Babak   | July 15   |   August 19    | Confirmed |
