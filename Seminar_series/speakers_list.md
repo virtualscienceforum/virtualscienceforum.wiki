@@ -42,6 +42,8 @@ To invite:
 
 -   Nicola Spaldin \[confirmed for May 27\]
 
+-   Jennifer Cano
+
 ## Experiment
 
 - Andrea Young
