@@ -98,3 +98,4 @@ others are available if they are unavailable on that date.
 |  July 22 | Nathalie de Leon  | Valla    | July 7   | July 22      | Confirmed |
 |  August 5 | Titus Neupert  | Eliska    | ?   | ?      | Confirmed |
 | August 19  | Mohammad Hafezi  | Babak   | July 15   |   August 19    | Confirmed |
+| Sept 2 | John Preskill | Evert | July 28 | Sept 2 | Awaiting |
