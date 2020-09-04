@@ -99,4 +99,4 @@ others are available if they are unavailable on that date.
 |  August 5 | Titus Neupert  | Eliska    | ?   | ?      | Confirmed |
 | August 19  | Mohammad Hafezi  | Babak   | July 15   |   August 19    | Confirmed |
 | Sept 2 | John Preskill | Evert | July 28 | Sept 2 | [No Response] |
-| | Michel Devoret | Valla | August 18 | Sept 2 | Declined Sept 2, possible Sept 16|
+| | Michel Devoret | Valla | August 18 | Sept 2 | Confirmed Sept 16|
