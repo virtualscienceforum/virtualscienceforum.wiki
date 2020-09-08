@@ -100,4 +100,4 @@ others are available if they are unavailable on that date.
 | August 19  | Mohammad Hafezi  | Babak   | July 15   |   August 19    | Confirmed |
 | Sept 2 | John Preskill | Evert | July 28 | Sept 2 | [No Response] |
 | Sept 16| Michel Devoret | Valla | August 18 | Sept 2 | Confirmed |
-| Sept 30| Pedram Roushan | Babak | Sept 8 | | Invited |
+| | Pedram Roushan | Babak | Sept 8 | Sept 30 | Invited |
