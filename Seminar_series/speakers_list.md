@@ -16,7 +16,7 @@ To invite:
 
 -   Xie Chen
 
--   Klaus Mølmer \[confirmed for June 10\]
+-   ~Klaus Mølmer \[confirmed for June 10\]~
 
 -   Atac Imamoglu
 
@@ -40,7 +40,7 @@ To invite:
 
 -   Oskar Vafek
 
--   Nicola Spaldin \[confirmed for May 27\]
+-   ~Nicola Spaldin \[confirmed for May 27\]~
 
 -   Jennifer Cano
 
@@ -48,7 +48,7 @@ To invite:
 
 - Andrea Young
 
--   [Vidya Madhavan](https://physics.illinois.edu/people/directory/profile/vm1) \[confirmed for May 13\]
+-   ~[Vidya Madhavan](https://physics.illinois.edu/people/directory/profile/vm1) \[confirmed for May 13\]~
 
 -   Immanuel Bloch
 
