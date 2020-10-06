@@ -24,7 +24,7 @@ To invite:
 
 -   Lenka Zdeborova
 
--   Mohammad Hafezi
+-   ~Mohammad Hafezi~
 
 -   Allan MacDonald
 
@@ -52,7 +52,7 @@ To invite:
 
 -   Immanuel Bloch
 
--   Michel Devoret
+-   ~Michel Devoret~
 
 -   Pablo Jarillo-Herrero
 
@@ -60,7 +60,7 @@ To invite:
 
 -   Markus Greiner
 
--   Ali Yazdani \[confirmed for June 24\]
+-   ~Ali Yazdani \[confirmed for June 24\]~
 
 -   Paola Cappellaro
 
@@ -68,11 +68,11 @@ To invite:
 
 -   Margaret Murnane
 
--   Nathalie de Leon \[confirmed for July 22\]
+-   ~Nathalie de Leon \[confirmed for July 22\]~
 
 -   Jagadeesh Moodera
 
--   Charlie Marcus \[confirmed for April 29\]
+-   ~Charlie Marcus \[confirmed for April 29\]~
 
 -   Jon Simon (U Chicago)
 
