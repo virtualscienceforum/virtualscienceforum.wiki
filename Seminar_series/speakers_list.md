@@ -100,4 +100,9 @@ others are available if they are unavailable on that date.
 | August 19  | Mohammad Hafezi  | Babak   | July 15   |   August 19    | Confirmed |
 | Sept 2 | John Preskill | Evert | July 28 | Sept 2 | [No Response] |
 | Sept 16| Michel Devoret | Valla | August 18 | Sept 2 | Confirmed |
-| | Pedram Roushan | Babak | Sept 8 | Sept 30 | Invited |
+| Sep 30 | Pedram Roushan | Babak | Sept 8 | Sept 30 | Confirmed |
+| Oct 14 | Brian Skinner | Valla | Sep 29 | Oct 14 | Confirmed |
+| Oct 28 | Natalia Ares | Eliska |  | | Accepted |
+| | Jennifer Cano | Babak | Oct 6 | Nov 11 | Invited |
+| Dec 9 | Deji Akinwande | Giulia | | | Accepted |
+
