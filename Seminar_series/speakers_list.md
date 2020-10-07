@@ -103,6 +103,6 @@ others are available if they are unavailable on that date.
 | Sep 30 | Pedram Roushan | Babak | Sept 8 | Sept 30 | Confirmed |
 | Oct 14 | Brian Skinner | Valla | Sep 29 | Oct 14 | Confirmed |
 | Oct 28 | Natalia Ares | Eliska | Sep 25 | Oct 14 | Accepted |
-| | Jennifer Cano | Babak | Oct 6 | Nov 11 | Invited |
+| Nov 11 | Jennifer Cano | Babak | Oct 6 | Nov 11 | Accepted |
 | Dec 9 | Deji Akinwande | Giulia | | | Accepted |
 
