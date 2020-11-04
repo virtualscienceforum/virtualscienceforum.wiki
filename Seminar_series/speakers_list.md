@@ -14,7 +14,7 @@ To invite:
 
 -   Barbara Terhal
 
--   Xie Chen
+-   Xie Chen \[Confirmed for Jan 20\]
 
 -   ~Klaus Mølmer \[confirmed for June 10\]~
 
@@ -105,4 +105,5 @@ others are available if they are unavailable on that date.
 | Oct 28 | Natalia Ares | Eliska | Sep 25 | Oct 14 | Confirmed |
 | Nov 11 | Jennifer Cano | Babak | Oct 6 | Nov 11 | Confirmed |
 | Dec 9 | Deji Akinwande | Giulia | | | Confirmed |
+| Jan 20 | Xie Chen | Evert | | Jan 20 | Confirmed |
 
