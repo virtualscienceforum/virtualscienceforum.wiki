@@ -9,18 +9,18 @@
 * Speakers' Corner
     * Anton went to all talks. It's hard for people to follow instructions. Two speakers out of four needed a reminder about starting the recording.
     * We should have the talks automatically recorded. The speakers can pause the recording if they wish ,but not stop it. The speaker will provide timestamps so the video can be trimmed before publication. 
-**Action point**: set up automatic recording of talks.
+**Action point**: set up automatic recording of talks. #228
     * Before Valla's talk the task starting the talk was running late, so Valla couldn't connect in advance. 
     * There was also a Zoom bug, and a person didn't have a name, thus the reminder wasn't sent (the script didn't work).
     * The next speaker for  this week miscalculated timezones, he opened two pull requests for re-schedulng (for updating the schedule and for sending an announcement to the participants, respectively). We should tell people if they have any problem of this type they shuold write it in the issue, and we will give them instructions, then can do the rescheduling manually. 
-**Action point**: add instructions to contact us in case of problems.
+**Action point**: add instructions to contact us in case of problems. #229
     * Often there are very few attendees, we should make a clear reccomandation to approach the colleagues who might be interested. 
-**Action point**: provide a template email they can send to their colleagues. 
-**Action point**: also ask them in the instructions to tell their audience how the Q&A is organized. 
-**Action point**: Let's also ask them to confirm they will follow the checklist. 
-**Action point**: Send speakers an email with the number of registrants a few days in advance. We can use different templates for different numbers. https://github.com/virtualscienceforum/automation (open an issue and please contribute ideas for the reminder)
+**Action point**: provide a template email they can send to their colleagues. #230
+**Action point**: also ask them in the instructions to tell their audience how the Q&A is organized. #231
+**Action point**: Let's also ask them to confirm they will follow the checklist. #231
+**Action point**: Send speakers an email with the number of registrants a few days in advance. We can use different templates for different numbers. https://github.com/virtualscienceforum/automation (open an issue and please contribute ideas for the reminder) #232
 
-- **Action point (Anton)**: Auto-opening of org issues
+- **Action point (Anton)**: Auto-opening of org issues #233
 
 * Anton's tutorial: it's a hands-on tutorial with 30 min exercise session with breakout rooms. They are finding people who will answer questions. They are using a cloud service for the computational environment. 
 The application is now approved!
