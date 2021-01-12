@@ -2,7 +2,7 @@
 
 Every other Wednesday, 7:30 PM CET (1:30 PM EST).
 
-**Please invite to one date and mark it in the table in reverse chronological order**, but note that
+**Please invite to one date and mark it in the table in chronological order**, but note that
 others are available if they are unavailable on that date.
 
 # Program
