@@ -11,7 +11,7 @@ others are available if they are unavailable on that date.
 |-|-|-|-|-|-|
 | Jan 20 | Leonid Levitov | Anton | | Jan 20 | Confirmed |
 | Feb 3 | Andrea Young | Valla | | Feb 3 | Confirmed |
-| Feb 17 | Xie Chen | Evert | | Feb 20 | Confirmed |
+| Feb 17 | Xie Chen | Evert | | Feb 17 | Confirmed |
 | Mar 3 |  |  | |  |  |
 | Mar 17 |  |  | |  |  |
 | Mar 31 |  |  | |  |  |
