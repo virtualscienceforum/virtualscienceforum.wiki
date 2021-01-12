@@ -49,3 +49,6 @@ others are available if they are unavailable on that date.
 - Margaret Murnane
 - Jagadeesh Moodera
 - Jon Simon (U Chicago)
+
+# Archives
+[LRC Speakers 2020](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers-2020-%5BArchived%5D)
