@@ -1,4 +1,7 @@
-# ** This page has been archived. Current page at [LRC Speakers](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers)
+# This page has been archived!
+→ Current page at [LRC Speakers](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers)
+
+***
 
 To invite:
 
