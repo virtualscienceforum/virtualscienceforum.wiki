@@ -1,0 +1,51 @@
+# Notes:
+
+Every other Wednesday, 7:30 PM CET (1:30 PM EST).
+
+**Please invite to one date and mark it in the table in reverse chronological order**, but note that
+others are available if they are unavailable on that date.
+
+# Program
+
+| confirmed date | Name  | Contact  | Date seminar invitation sent | Proposed date | Accept/decline   |
+|-|-|-|-|-|-|
+| Jan 20 | Xie Chen | Evert | | Jan 20 | Confirmed |
+| Feb 3 |  |  | |  |  |
+| Feb 17 |  |  | |  |  |
+| Mar 3 |  |  | |  |  |
+| Mar 17 |  |  | |  |  |
+| Mar 31 |  |  | |  |  |
+| Apr 14 |  |  | |  |  |
+| Apr 28 |  |  | |  |  |
+| May 12 |  |  | |  |  |
+| May 26 |  |  | |  |  |
+
+# Suggestions
+## Theory
+
+- Joel Moore
+- Marcel Franz \[tried - declined for spring 2020 \]
+- Gil Refael
+- Daniel Arovas
+- Barbara Terhal
+- Atac Imamoglu
+- Barbara Kraus
+- Lenka Zdeborova
+- Lucile Savary \[Declined in 2020 \]
+- Leonid Glazman
+- Jairo Sinova
+- Jason Alicea
+- Yaroslav Tserkovnyak
+- Oskar Vafek
+
+## Experiment
+
+- Immanuel Bloch
+- Pablo Jarillo-Herrero
+- Andrew Mackenzie
+- Markus Greiner
+- Paola Cappellaro
+- Andreas Wallraff
+- Margaret Murnane
+- Jagadeesh Moodera
+- Jon Simon (U Chicago)
