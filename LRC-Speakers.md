@@ -12,13 +12,13 @@ others are available if they are unavailable on that date.
 | Jan 20 | Leonid Levitov | Anton | | Jan 20 | Confirmed |
 | Feb 3 | Andrea Young | Valla | | Feb 3 | Confirmed |
 | Feb 17 | Xie Chen | Evert | | Feb 17 | Confirmed |
-| Mar 3 |  |  | |  |  |
-| Mar 17 |  |  | |  |  |
-| Mar 31 |  |  | |  |  |
-| Apr 14 |  |  | |  |  |
-| Apr 28 |  |  | |  |  |
-| May 12 |  |  | |  |  |
-| May 26 |  |  | |  |  |
+| Mar 3 | Monika Aidelsburger | Eliška |  | Mar 3 |  |
+| Mar 17 | March Meeting | - | - | - | - |
+| Mar 31 |  |  |  |  |  |
+| Apr 14 |  |  |  |  |  |
+| Apr 28 |  |  |  |  |  |
+| May 12 |  |  |  |  |  |
+| May 26 |  |  |  |  |  |
 
 # Suggestions
 ## Theory
@@ -37,6 +37,7 @@ others are available if they are unavailable on that date.
 - Jason Alicea
 - Yaroslav Tserkovnyak
 - Oskar Vafek
+- André Eckardt
 
 ## Experiment
 
@@ -49,6 +50,7 @@ others are available if they are unavailable on that date.
 - Margaret Murnane
 - Jagadeesh Moodera
 - Jon Simon (U Chicago)
+- Monika Aidelsburger
 
 # Archives
 [LRC Speakers 2020](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers-2020-%5BArchived%5D)
