@@ -1,3 +1,5 @@
+# ** This page has been archived. Current page at [LRC Speakers](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers)
+
 To invite:
 
 ## Theory
@@ -105,5 +107,3 @@ others are available if they are unavailable on that date.
 | Oct 28 | Natalia Ares | Eliska | Sep 25 | Oct 14 | Confirmed |
 | Nov 11 | Jennifer Cano | Babak | Oct 6 | Nov 11 | Confirmed |
 | Dec 9 | Deji Akinwande | Giulia | | | Confirmed |
-| Jan 20 | Xie Chen | Evert | | Jan 20 | Confirmed |
-
