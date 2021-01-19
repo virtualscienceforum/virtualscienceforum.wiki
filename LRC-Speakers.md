@@ -38,6 +38,9 @@ others are available if they are unavailable on that date.
 - Yaroslav Tserkovnyak
 - Oskar Vafek
 - André Eckardt
+- Joseph Checkelsky
+- Ian Fischer
+- Ni Ni
 
 ## Experiment
 
