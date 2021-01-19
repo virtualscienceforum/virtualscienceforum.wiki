@@ -24,22 +24,20 @@ others are available if they are unavailable on that date.
 ## Theory
 
 - Joel Moore
-- Marcel Franz \[tried - declined for spring 2020 \]
+- Marcel Franz \[tried - declined for spring 2020\]
 - Gil Refael
 - Daniel Arovas
 - Barbara Terhal
 - Atac Imamoglu
 - Barbara Kraus
 - Lenka Zdeborova
-- Lucile Savary \[Declined in 2020 \]
+- Lucile Savary \[Declined in 2020\]
 - Leonid Glazman
 - Jairo Sinova
 - Jason Alicea
 - Yaroslav Tserkovnyak
 - Oskar Vafek
 - André Eckardt
-- Joseph Checkelsky
-- Ian Fischer
 
 ## Experiment
 
@@ -52,7 +50,9 @@ others are available if they are unavailable on that date.
 - Margaret Murnane
 - Jagadeesh Moodera
 - Jon Simon (U Chicago)
-- Monika Aidelsburger
+- Monika Aidelsburger \[Invited - Confirmed\]
+- Joseph Checkelsky
+- Ian Fischer
 - Ni Ni
 
 # Archives
