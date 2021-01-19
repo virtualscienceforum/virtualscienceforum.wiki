@@ -40,7 +40,6 @@ others are available if they are unavailable on that date.
 - André Eckardt
 - Joseph Checkelsky
 - Ian Fischer
-- Ni Ni
 
 ## Experiment
 
@@ -54,6 +53,7 @@ others are available if they are unavailable on that date.
 - Jagadeesh Moodera
 - Jon Simon (U Chicago)
 - Monika Aidelsburger
+- Ni Ni
 
 # Archives
 [LRC Speakers 2020](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers-2020-%5BArchived%5D)
