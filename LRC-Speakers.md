@@ -14,7 +14,7 @@ others are available if they are unavailable on that date.
 | Feb 17 | Xie Chen | Evert | | Feb 17 | Confirmed |
 | Mar 3 | Monika Aidelsburger | Eliška |  | Mar 3 | Confirmed |
 | Mar 17 | *March Meeting* | - | - | - | - |
-| Mar 31 |  |  |  |  |  |
+| Mar 31 | Andrew Mackenzie  | Alberto  |  | Mar 31 | Confirmed |
 | Apr 14 |  |  |  |  |  |
 | Apr 28 |  |  |  |  |  |
 | May 12 |  |  |  |  |  |
@@ -43,7 +43,7 @@ others are available if they are unavailable on that date.
 
 - Immanuel Bloch
 - Pablo Jarillo-Herrero
-- Andrew Mackenzie
+- Andrew Mackenzie \[Invited - Confirmed\]
 - Markus Greiner
 - Paola Cappellaro
 - Andreas Wallraff
@@ -52,7 +52,7 @@ others are available if they are unavailable on that date.
 - Jon Simon (U Chicago)
 - Monika Aidelsburger \[Invited - Confirmed\]
 - Joseph Checkelsky
-- Ian Fischer
+- Ian Fischer \[Invited - Declined\]
 - Ni Ni
 
 # Archives
