@@ -59,6 +59,9 @@ others are available if they are unavailable on that date.
 - Yiwen Chu
 - Jonathan Home
 - Amir Safavi-Naeini
+- Giordano Scapucci
+- Michelle Simmons
+- Menno Veldhorst
 
 # Archives
 [LRC Speakers 2020](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers-2020-%5BArchived%5D)
