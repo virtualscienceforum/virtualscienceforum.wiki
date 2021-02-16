@@ -38,6 +38,7 @@ others are available if they are unavailable on that date.
 - Yaroslav Tserkovnyak
 - Oskar Vafek
 - André Eckardt
+- Antoine Georges
 
 ## Experiment
 
@@ -54,6 +55,7 @@ others are available if they are unavailable on that date.
 - Joseph Checkelsky
 - Ian Fischer \[Invited - Declined\]
 - Ni Ni
+- Yiwen Chu
 
 # Archives
 [LRC Speakers 2020](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers-2020-%5BArchived%5D)
