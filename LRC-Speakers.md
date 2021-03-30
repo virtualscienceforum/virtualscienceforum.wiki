@@ -15,7 +15,7 @@ others are available if they are unavailable on that date.
 | Mar 3 | Monika Aidelsburger | Eliška |  | Mar 3 | Confirmed |
 | Mar 17 | *March Meeting* | - | - | - | - |
 | Mar 31 | Andrew Mackenzie  | Alberto  |  | Mar 31 | Confirmed |
-| Apr 14 | Andreas Wallraff | Evert |  | Apr 14 | Pending |
+| Apr 14 | Andreas Wallraff | Evert |  | Apr 14 | Confirmed |
 | Apr 28 | Michael Sentef | Alberto |  | Apr 28 | Confirmed |
 | May 12 |  |  |  |  |  |
 | May 26 |  |  |  |  |  |
