@@ -19,6 +19,7 @@ others are available if they are unavailable on that date.
 | Apr 28 | Michael Sentef | Alberto |  | Apr 28 | Confirmed |
 | May 12 | Jon Simon | Babak |  | May 12 | Confirmed |
 | May 26 | Giuseppe Carleo | Michael |  | May 26 | Confirmed |
+| June 9 | Shruti Puri | Valla | | June 9 | |
 
 # Suggestions
 ## Theory
@@ -39,7 +40,7 @@ others are available if they are unavailable on that date.
 - Oskar Vafek
 - André Eckardt
 - Antoine Georges
-- Shruti Puri
+- Shruti Puri \[Invited\]
 
 ## Experiment
 
