@@ -65,6 +65,7 @@ others are available if they are unavailable on that date.
 - Michelle Simmons
 - Menno Veldhorst
 - Nadya Mason
+- Mark Dean
 
 # Archives
 [LRC Speakers 2020](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers-2020-%5BArchived%5D)
