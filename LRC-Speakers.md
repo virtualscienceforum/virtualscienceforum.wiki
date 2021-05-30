@@ -21,6 +21,7 @@ others are available if they are unavailable on that date.
 | May 26 | Giuseppe Carleo | Michael |  | May 26 | Confirmed |
 | June 9 | Prineha Narang | Michael | | June 9 | Confirmed |
 | June 23 | Sebastian Huber | Eliska | | June 23 | Confirmed |
+| July 7 | Andrea Caviglia | Anton | | | |
 
 # Suggestions
 ## Theory
