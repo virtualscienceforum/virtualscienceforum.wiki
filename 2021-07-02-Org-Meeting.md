@@ -34,7 +34,7 @@ Anton (chair), Evert, Valla
 
 ## Other business
 
-- Plans to restart working on the workshop registration form
+- Plans to restart working on the zoom registration form https://github.com/virtualscienceforum/automation/pull/25
 - In view of the upcoming update, we plan to keep gh issues for talk registration.
 
 ## Next chair
