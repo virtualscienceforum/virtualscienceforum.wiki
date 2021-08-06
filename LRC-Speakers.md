@@ -23,8 +23,8 @@ others are available if they are unavailable on that date.
 | June 23 | Sebastian Huber | Eliska | | June 23 | Confirmed |
 | ~July 7~ | ~Andrea Caviglia~ | ~Anton~ | | ~July 7~ | ~Confirmed~ Cancelled |
 | Sept 1 | Richard Kueng | Evert | | | Confirmed |
-| Sept 15 | | Andrea Caviglia | Anton | | July 7 | Confirmed |
-| Sept 29 | Cui-Zu Chang | Valla| July 2 | Sept 29 | Confirmed |
+| Sept 15 | Andrea Caviglia | Anton | | July 7 | Confirmed |
+| Sept 29 | Cui-Zu Chang | Valla | July 2 | Sept 29 | Confirmed |
 
 # Suggestions
 ## Theory
