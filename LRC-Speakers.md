@@ -71,6 +71,7 @@ others are available if they are unavailable on that date.
 - Menno Veldhorst
 - Nadya Mason
 - Mark Dean
+- Julia Mundy
 
 # Archives
 [LRC Speakers 2020](https://github.com/virtualscienceforum/virtualscienceforum/wiki/LRC-Speakers-2020-%5BArchived%5D)
