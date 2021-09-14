@@ -20,7 +20,7 @@ See github item #421
 
 Any action items?
  * **Action item** Turn Speakers' Corner advertisement/exploration into an issue for collecting ideas and feedback
- * **Action item** Invite Jean-Sebastian Caux from SciPost to join and brainstorm.
+ * **Action item (Anton)** Invite Jean-Sebastian Caux from SciPost to join and brainstorm.
      * Perhaps have a 'special seminar' and ask him how SciPost goes. Anton will ask, once we have settled on a proposed format and topics.
      * How do we ensure continuity, when some volunteers wil come and go?
      * "We would like to learn from his experience. Looking back now that SciPost is established, what does he think worked well? How did he tackle important issues?"
