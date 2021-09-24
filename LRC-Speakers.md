@@ -26,6 +26,7 @@ others are available if they are unavailable on that date.
 | Sept 15 | Andrea Caviglia | Anton | | July 7 | Confirmed |
 | Sept 29 | Cui-Zu Chang | Valla | July 2 | Sept 29 | Confirmed |
 | Oct 13 | Atac Imamoglu | Michael | | | Confirmed |
+| Nov 24 | Corentin Coulais | Anton | | | Confirmed |
 
 # Suggestions
 ## Theory
