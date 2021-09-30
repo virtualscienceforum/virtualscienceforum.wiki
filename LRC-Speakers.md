@@ -27,6 +27,7 @@ others are available if they are unavailable on that date.
 | Sept 29 | Cui-Zu Chang | Valla | July 2 | Sept 29 | Confirmed |
 | Oct 13 | Atac Imamoglu | Michael | | | Confirmed |
 | Oct 27 | Nicole Yunger Halpern | Michael | | | Confirmed |
+| Nov 10 | David Goldhaber Gordon | Valla | | | |
 | Nov 24 | Corentin Coulais | Anton | | | Confirmed |
 
 # Suggestions
