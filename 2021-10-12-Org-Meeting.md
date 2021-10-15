@@ -1,9 +1,9 @@
 # VSF Organizational Meeting 12 October 16:30 European / 10:30 AM Eastern
 
-## MEETING STATUS: OPEN
+## MEETING STATUS: CLOSED
 
 Present: Evert (chair), Anton, Valla
-Asynchronous:
+Asynchronous:Alberto
 
 ## LRC
 
@@ -30,8 +30,8 @@ Asynchronous:
 - Anton will now work on github talk application forms
 - @Evert, do you have twitter bot credentials?
     - Yes :+1:
-    - Please add these to the automation secrets
-        - :+1:
+    - ~~Please add these to the automation secrets~~
+        - Done :+1:
 
 ## Other business
 
@@ -40,6 +40,10 @@ Asynchronous:
     - Self-Propelled Seminar Series 
 - Anton didn't yet hear back from JS Caux about the SciPost presentation, will follow up on it.
 
+- Alberto heard from CuWip (copy pasting email):" Thank you for the clarification. We receive funds from DOE and NSF and the requirement is that we serve US students exclusively. We are currently partnered with International Atomic Energy Agency (IAEA) to host a virtual component of CUWiP 2022. As a partner, APS does the following: Provide an outline of what CUWIP is and allow access to some workshops that will take place at  in-person sites. We do not provide funding at all, they  do not participate in our meetings with our National Organizing Committee, and they draft their own agenda. While we appreciate the sentiment, I think it would be best not to apply using the system intended for traditional in-person sites. However, you can feel free to email your proposal directly to women@aps.org to be considered for a 2023 virtual option, contingent upon if we decide to partner with IAEA again in 2023."
+
 ## Next chair
 
 Anton and Evert are available, but for the sake of rotation we invite asynchronous participants to volunteer.
+
+Alberto will be traveling the next three tuesdays and won't be available.
