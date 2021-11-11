@@ -1,6 +1,6 @@
 # VSF Organizational Meeting 9 November 16:30 European / 10:30 AM Eastern
 
-## OPEN 
+## CLOSED 
 
 Present: Anton, Evert, Valla, Giulia (chair)
 Asynchronous contributors: Babak
