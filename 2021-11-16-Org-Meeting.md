@@ -1,6 +1,6 @@
 # VSF Organizational Meeting 16 November 16:30 European / 10:30 AM Eastern
 
- ## OPEN 
+ ## CLOSED 
 
  Present: Eliška, Babak, Valla
  Asynchronous contributors: Anton (broken wifi today), Giulia
