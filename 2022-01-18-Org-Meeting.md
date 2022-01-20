@@ -1,6 +1,6 @@
 # VSF Organizational Meeting 18 January 16:30 European / 10:30 AM Eastern
 
- ## OPEN 
+ ## CLOSED
 
  Present: Michael, Anton, Eliska, Alberto
  Asynchronous contributors: 
